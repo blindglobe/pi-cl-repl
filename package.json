@@ -1,0 +1,33 @@
+{
+  "name": "@ajrossini/pi-cl-repl",
+  "version": "0.1.0",
+  "description": "Persistent Common Lisp session bridge for pi: evaluate code and load ASDF systems in a long-lived Lisp process, with packages staying loaded across calls.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "common-lisp",
+    "lisp",
+    "asdf",
+    "quicklisp",
+    "repl",
+    "extension"
+  ],
+  "license": "MIT",
+  "author": "AJ Rossini <blindglobe@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blindglobe/pi-cl-repl.git"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/cl-repl/index.ts"
+    ]
+  }
+}

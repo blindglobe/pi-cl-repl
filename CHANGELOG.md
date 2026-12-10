@@ -1,0 +1,20 @@
+# Changelog
+
+## [0.1.0] - 2025-12-10
+
+Initial release.
+
+- Registers the `cl_repl_eval` tool: evaluate Common Lisp code in a
+  persistent Lisp session (SBCL default with `--non-interactive`;
+  also `ecl`, `ccl`/`ccl64`, `abcl`). Packages and loaded systems
+  persist across calls.
+- Registers the `cl_repl_load` tool: load (or force-reload) an ASDF
+  system in the persistent session (Quicklisp, with asdf fallback).
+- Registers the `/cl-repl` command: status, `quit`, `restart`.
+- Lazy session: spawned on first tool call, killed on
+  `session_shutdown`. Unique per-request sentinel (eval output can
+  never collide with it). On timeout the session is killed.
+- Quicklisp auto-discovery: `QUICKLISP_HOME`, `~/quicklisp`,
+  `~/common-lisp/quicklisp`, MacPorts location.
+- System names validated against a conservative charset before
+  interpolation into the generated (and reported) temp helper.
