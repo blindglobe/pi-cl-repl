@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.0] - 2026-12-11
+
+ECL verification release.
+
+- Verified the persistent session under ECL 26.3.27 (`/opt/local/bin/ecl`):
+  eval (arithmetic, multi-form with package persistence, per-form error
+  handling), load (cl-dataframe), eval in the loaded package, status,
+  and stop — all pass with no code changes.
+
 ## [0.1.0] - 2025-12-10
 
 Initial release.
