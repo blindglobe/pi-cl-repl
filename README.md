@@ -84,7 +84,7 @@ pi-cl-repl/
         └── helper.ts     # generated Lisp helper script
 ```
 
-Companion packages: [pi-cl-reload](../pi-cl-reload) (one-shot
+Companion packages: [pi-cl-reload](https://github.com/blindglobe/pi-cl-reload) (one-shot
 compile check), [pi-cl-parens](../pi-cl-parens) (paren balance),
 [pi-cl-package-lint](../pi-cl-package-lint) (portability rules),
 [pi-cl-test-matrix](../pi-cl-test-matrix) (multi-implementation tests).
