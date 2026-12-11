@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.0] - 2026-12-11
+
+CCL verification release.
+
+- Verified the persistent session under CCL 1.14 (`/opt/local/bin/ccl64`,
+  darwinarm64): eval (arithmetic, multi-form with package persistence,
+  per-form error handling), load (cl-dataframe), eval in the loaded
+  package, status, and stop — all pass with no code changes.
+
 ## [0.2.0] - 2026-12-11
 
 ECL verification release.

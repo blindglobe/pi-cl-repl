@@ -53,7 +53,7 @@ status output) before trusting the session with sensitive code.
 ## Install
 
 ```bash
-pi install git:github.com/blindglobe/pi-cl-repl@v0.2.0
+pi install git:github.com/blindglobe/pi-cl-repl@v0.3.0
 ```
 
 Or try it for one invocation without adding it to settings:
